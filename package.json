@@ -138,6 +138,9 @@
     "vite-plugin-html": "^3.2.2",
     "zod": "^4.4.3"
   },
+  "overrides": {
+    "domutils": "^4.1.0"
+  },
   "dependencies": {
     "@draggable/formeo-languages": "^3.10.2",
     "@draggable/i18n": "^1.0.7",
